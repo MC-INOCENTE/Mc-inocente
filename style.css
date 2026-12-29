@@ -1,0 +1,26 @@
+body{
+  background-color: black;
+  color: white;
+  text-align: center;
+
+  background-image: url("foto.jpg");
+  background-size: cover;
+  background-position: center;
+
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  
+}
+
+a{
+  color: gold;
+  text-decoration: none;
+  margin: 10px;
+}
+
+img{
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
