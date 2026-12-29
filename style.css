@@ -235,7 +235,6 @@ footer {
   line-height: 1.8;
 }
 
-
 @media (max-width: 600px) {
   .topo nav a {
     display: none;
