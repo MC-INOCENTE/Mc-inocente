@@ -1,26 +1,276 @@
-body{
-  background-color: black;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
   color: white;
   text-align: center;
-
-  background-image: url("foto.jpg");
+  background:
+    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.92) 65%),
+    url("foto.jpg");
   background-size: cover;
-  background-position: center;
-
+  background-position: center top;
   background-repeat: no-repeat;
+  background-color: black;
   min-height: 100vh;
-  
 }
 
-a{
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(0,0,0,0.88);
+  border-bottom: 1px solid #8a6d1f;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.logo {
+  color: gold;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.logo-texto small {
+  color: gold;
+  letter-spacing: 3px;
+  font-size: 9px;
+}
+
+.topo nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-left: 14px;
+}
+
+main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 34px 18px 30px;
+}
+
+.foto {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  border: 4px solid gold;
+  object-fit: cover;
+  box-shadow: 0 0 35px rgba(255,215,0,0.45);
+}
+
+h1 {
+  font-size: 52px;
+  font-style: italic;
+  letter-spacing: 1px;
+  margin-top: 24px;
+  text-shadow: 3px 3px 0 black;
+}
+
+h1 span {
+  color: gold;
+}
+
+.arroba {
+  letter-spacing: 4px;
+  margin: 8px 0 16px;
+}
+
+.frase {
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.descricao {
+  margin: 18px 0 24px;
+  line-height: 1.6;
+}
+
+.descricao span {
+  color: gold;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.botao {
+  display: inline-block;
+  background: linear-gradient(gold, #b8860b);
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 13px 24px;
+  border-radius: 10px;
+  border: 1px solid gold;
+}
+
+.botao.vazado {
+  background: rgba(0,0,0,0.55);
+  color: white;
+}
+
+.redes {
+  margin: 22px 0 8px;
+}
+
+.redes a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin: 0 5px;
+  border: 1px solid gold;
+  border-radius: 50%;
   color: gold;
   text-decoration: none;
-  margin: 10px;
+  background: rgba(0,0,0,0.55);
 }
 
-img{
-  width: 180px;
-  height: 180px;
-  border-radius: 50%;
+h2 {
+  font-size: 15px;
+  letter-spacing: 5px;
+  font-weight: normal;
+  margin: 34px 0 18px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  color: white;
+  text-decoration: none;
+  background: rgba(10,10,18,0.82);
+  border: 1px solid #6f5a20;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid gold;
+  border-radius: 12px;
+  color: gold;
+  font-size: 24px;
+  background: rgba(255,215,0,0.08);
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 3px;
+}
+
+.texto small {
+  color: #cccccc;
+}
+
+.seta {
+  color: gold;
+  font-size: 28px;
+}
+
+.lancamento {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  background: rgba(10,10,18,0.88);
+  border: 1px solid #6f5a20;
+  border-radius: 14px;
+  padding: 12px 16px;
+}
+
+.lancamento img {
+  width: 58px;
+  height: 58px;
+  border-radius: 8px;
   object-fit: cover;
+}
+
+.play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: gold;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.ondas {
+  color: gold;
+  letter-spacing: 2px;
+}
+
+footer {
+  margin-top: 34px;
+  color: #dddddd;
+  font-size: 12px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+
+@media (max-width: 600px) {
+  .topo nav a {
+    display: none;
+  }
+
+  .topo nav a:last-child {
+    display: inline;
+    font-size: 22px;
+    color: gold;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .foto {
+    width: 190px;
+    height: 190px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .frase {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .botao {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .ondas {
+    display: none;
+  }
 }
